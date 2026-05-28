@@ -1,0 +1,10 @@
+user_id,place_name,category,description,rating
+1,Taj Mahal,Historical,"Beautiful monument in Agra",5
+1,Goa Beach,Beach,"Famous beach destination",4
+2,Charminar,Historical,"Historic monument in Hyderabad",5
+2,Kerala Backwaters,Nature,"Relaxing boat experience",4
+3,Mysore Palace,Historical,"Royal palace in Karnataka",5
+3,Manali,Hill Station,"Snow and mountains",4
+4,Goa Beach,Beach,"Nightlife and beach fun",5
+4,Manali,Hill Station,"Adventure activities",4
+5,Taj Mahal,Historical,"World wonder",5
